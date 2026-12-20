@@ -2077,10 +2077,9 @@ Until AI can do SFX reading & translation, clean up pages manually without image
 
 <small>...I wonder if Meta AI glasses can play mahjong for you?</small>
 <>
-=begin
-[35] When You Make a New Username, It's Not Just a Name It's Baba It's You (?)<>2026-12-20<>04:39<>
+[35] When You Make a New Username, It's Not Just a Name It's Baba It's You (?)<>2026-12-19<>21:01<>
 Most people are pretty bad at making usernames.
-I think a username is the most important thing you can have online, even more than a personality. You can <i>not</i> have the latter (most don't) and you'd still find yourself in a pretty nice spot.
+I think a username is the most important thing you can have online, even more than a personality. You can not have the latter (most don't) and you'd still find yourself in a pretty nice spot.
 
 I know this because I am that type of person.
 
@@ -2099,4 +2098,3 @@ and a person with a dull doxx... might as well be a Dull Person!
 
 <ruby style="font-size:16px;">以上<rt>That's all!!</rt></ruby>！！
 <>
-=end
